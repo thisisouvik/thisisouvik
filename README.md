@@ -30,57 +30,20 @@ Open to collaborations and freelance work. [Visit my portfolio](https://thisisou
 
 -----
 
-### <img src="https://media.giphy.com/media/1oF1KAEYvmXBMo6uTS/giphy.gif" width="28" alt="" /> Tech Stack &amp; Tools
+<!-- Skills Section -->
+### 💻 Tech Stack & Tools
 
-<p align="center">
-  <strong>AI &amp; automation</strong><br />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/AI%20agents-7540BD?style=for-the-badge" alt="AI agents" />
-  <img src="https://img.shields.io/badge/RAG-4338CA?style=for-the-badge" alt="RAG" />
-  <img src="https://img.shields.io/badge/Embeddings-0F766E?style=for-the-badge" alt="Embeddings" />
-  <img src="https://img.shields.io/badge/Tool%20calling-9D174D?style=for-the-badge" alt="Tool calling" />
-</p>
 
-<p align="center">
-  <strong>Web &amp; mobile</strong><br />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-075985?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&amp;logo=dart&amp;logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/BLoC-263238?style=for-the-badge" alt="BLoC" />
-</p>
+<br/>
 
-<p align="center">
-  <strong>Backend &amp; data</strong><br />
-  <img src="https://img.shields.io/badge/FastAPI-00796B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-171717?style=for-the-badge&amp;logo=flask&amp;logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-245C78?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-171717?style=for-the-badge&amp;logo=supabase&amp;logoColor=3ECF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" alt="Firebase" />
-</p>
-
-<p align="center">
-  <strong>Web3</strong><br />
-  <img src="https://img.shields.io/badge/Rust-171717?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&amp;logo=solidity&amp;logoColor=white" alt="Solidity" />
-  <img src="https://img.shields.io/badge/Stellar-171717?style=for-the-badge&amp;logo=stellar&amp;logoColor=white" alt="Stellar" />
-  <img src="https://img.shields.io/badge/Soroban-7039AB?style=for-the-badge" alt="Soroban" />
-  <img src="https://img.shields.io/badge/Algorand-111111?style=for-the-badge&amp;logo=algorand&amp;logoColor=white" alt="Algorand" />
-  <img src="https://img.shields.io/badge/Midnight-252949?style=for-the-badge" alt="Midnight" />
-</p>
-
-<p align="center">
-  <strong>Tools &amp; deployment</strong><br />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Docker-1067BA?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-2456AE?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Figma-A73521?style=for-the-badge&amp;logo=figma&amp;logoColor=white" alt="Figma" />
-</p>
+| Domain | Technologies |
+| :--- | :--- |
+| 🤖 **AI & Automation** | Python, AI Agents, RAG, Embeddings, MCP, n8n |
+| 🌐 **Web Development** | Next.js, React, TypeScript, JavaScript, Tailwind CSS |
+| 📱 **Mobile Development** | Flutter, Dart, BLoC |
+| ⚙️ **Backend & Data** | FastAPI, Flask, PostgreSQL, MySQL, Supabase, Firebase |
+| ⛓️ **Web3 & Blockchain** | Rust, Solidity, Stellar, Soroban, Algorand, Midnight |
+| ☁️ **DevOps & Tools** | Git, GitHub Actions, Docker, Vercel, GCP, Figma |
 
 -----
 
